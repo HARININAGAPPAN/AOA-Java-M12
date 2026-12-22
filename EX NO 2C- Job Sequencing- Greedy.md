@@ -1,4 +1,31 @@
 # **EX 2C Job Sequencing using Greedy Approach**
+# **EX 2C Job Sequencing using Greedy Approach**
+
+## **AIM:**
+
+To write a Java program that schedules jobs using the Greedy Approach.
+Each job has:
+
+* A unique Job ID
+* A Deadline
+* A Profit (earned only if the job is completed on or before its deadline)
+
+Each job takes **1 unit of time** and only one job can be done at a time.
+The goal is to complete the maximum number of jobs with the **maximum total profit**.
+
+---
+
+## **Algorithm**
+
+1. Read the number of jobs and input each job’s id, deadline, and profit.
+2. Sort the jobs in decreasing order of profit.
+3. Find the maximum deadline among all jobs.
+4. Create a time-slot array to track free and occupied slots.
+5. For each job in sorted order, assign it to the latest free slot before or on its deadline.
+6. Count how many jobs were done and compute the total profit.
+7. Print the number of jobs completed and the total profit.
+
+---
 ## **Program:**
 
 ```java
