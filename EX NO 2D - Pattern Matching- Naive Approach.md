@@ -1,4 +1,41 @@
+
 # **EX 2D – Pattern Matching using Naive Approach**
+
+## **AIM:**
+
+To write a Java program using the **Naive Pattern Matching** technique to find all occurrences of a pattern in a given text.
+
+## **Given:**
+
+A text string of length **n** and a pattern string of length **m**, where **n > m**.
+The task is to print all positions where the pattern occurs in the text.
+
+### **Example:**
+
+* **Input:**
+  text = "THIS IS A TEST TEXT"
+  pattern = "TEST"
+  **Output:** Pattern found at index 10
+
+* **Input:**
+  text = "AABAACAADAABAABA"
+  pattern = "AABA"
+  **Output:**
+  Pattern found at index 0
+  Pattern found at index 9
+  Pattern found at index 12
+
+---
+
+## **Algorithm**
+
+1. Read the text string and the pattern string.
+2. Find the lengths of the text (**n**) and pattern (**m**).
+3. Loop from index `0` to `n - m`.
+4. For each position, compare characters of text and pattern one by one.
+5. If all characters match, print the index where the pattern starts.
+
+---
 ## **Program:**
 
 ```java
